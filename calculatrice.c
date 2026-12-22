@@ -7,3 +7,6 @@ float addition(float a, float b){
 float soustraction(float a, float b){
     returna-b;
 }
+float multiplication(float a, float b) {
+    return a * b;
+}
