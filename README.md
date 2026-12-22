@@ -4,10 +4,10 @@
 Ce mini-projet a été réalisé dans le cadre du TP Git & GitHub. Il s'agit d'une calculatrice en ligne de commande écrite en langage C, permettant d'effectuer les quatre opérations arithmétiques de base (addition, soustraction, multiplication et division) à l'aide de fonctions modulaires.
 
 ## Membres du groupe et répartition des tâches
-* **Benbaya Mohamed 1** : Initialisation du dépôt, `calculatrice.h`, `main.c` et `README.md`
-* **Hedhli Mahjoub 2** : Fonctions `addition` et `soustraction`
-* **Abbassi Mohamed 3** : Fonction `multiplication`
-* **Awled Abda Ferdawess 4** : Fonction `division` (avec gestion d'erreur) et tests
+* **Benbaya Mohamed SI B2 ** : Initialisation du dépôt, `calculatrice.h`, `main.c` et `README.md`
+* **Awled Abda Ferdawess SI B2 **: Fonctions `addition` et `soustraction`
+* **Hedhli Mahjoub SI B1 ** : Fonction `multiplication`
+* **Abbasi Mohamed SI B1 ** : Fonction `division` (avec gestion d'erreur) et test
 
 ## Compilation et exécution
 ```bash
