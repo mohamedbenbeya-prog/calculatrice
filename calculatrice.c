@@ -1,3 +1,4 @@
+#include <stdio.h>
 #include "calculatrice.h"
 
 float addition(float a, float b){
