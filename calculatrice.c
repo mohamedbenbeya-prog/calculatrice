@@ -10,3 +10,10 @@ float soustraction(float a, float b){
 float multiplication(float a, float b) {
     return a * b;
 }
+float division(float a, float b) {
+    if (b == 0) {
+        printf("Erreur : division par zero impossible.\n");
+        return 0;
+    }
+    return a / b;
+}
